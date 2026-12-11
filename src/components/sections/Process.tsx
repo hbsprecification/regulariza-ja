@@ -55,7 +55,7 @@ const Process = () => {
       <div className="container relative z-10">
         {/* Header */}
         <div ref={headingRef} className="reveal mx-auto max-w-3xl text-center">
-          <span className="tech-tag justify-center">SYS.04 · METODOLOGIA</span>
+          <span className="tech-tag justify-center">METODOLOGIA</span>
           <h2
             id="process-heading"
             className="mt-4 font-display text-3xl font-black text-white drop-shadow-[0_2px_10px_rgba(255,255,255,0.15)] sm:text-4xl"
@@ -63,7 +63,7 @@ const Process = () => {
             Processo Técnico de Regularização
           </h2>
           <p className="mt-4 text-gray-300 leading-[1.7] drop-shadow-sm sm:text-lg">
-            Um fluxo de trabalho estruturado para garantir a legalidade do seu ativo imobiliário,
+            Um fluxo de trabalho estruturado para garantir a legalidade do seu imóvel,
             com precisão em cada fase e mitigação de riscos burocráticos.
           </p>
           <div className="beam-divider mx-auto mt-8 max-w-md" aria-hidden />

@@ -6,7 +6,7 @@ const benefits = [
   {
     icon: TrendingUp,
     title: "Imóvel valorizado",
-    desc: "Imóveis regularizados podem valer até 30% mais no mercado de revenda.",
+    desc: "Imóveis regularizados costumam valer mais e vender mais rápido.",
   },
   {
     icon: Banknote,
@@ -55,7 +55,7 @@ const Benefits = () => {
             O que muda quando seu imóvel está regular
           </h2>
           <p className="mt-4 text-gray-300 leading-[1.7] drop-shadow-sm sm:text-lg">
-            Regularizar não é apenas papelada — é transformar o seu imóvel em um ativo líquido, valorizado e protegido juridicamente.
+            Regularizar não é apenas papelada — é transformar o seu imóvel em um patrimônio líquido, valorizado e protegido juridicamente.
           </p>
         </div>
 

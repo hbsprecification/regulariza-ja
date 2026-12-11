@@ -29,14 +29,13 @@ const Problem = () => {
       <div className="container relative z-10">
         <div ref={headerRef} className="reveal mx-auto max-w-3xl text-center">
           <span className="inline-flex items-center gap-2 rounded-md bg-accent/10 px-3 py-1 text-[11px] font-bold uppercase tracking-widest text-accent ring-1 ring-accent/20">
-            <AlertCircle className="h-3.5 w-3.5" /> Auditoria Preliminar
+            <AlertCircle className="h-3.5 w-3.5" /> Diagnóstico Rápido
           </span>
           <h2 id="problems-heading" className="mt-5 font-display text-3xl font-black text-white drop-shadow-[0_2px_10px_rgba(255,255,255,0.15)] sm:text-4xl">
-            Sintomas de Irregularidade Imobiliária
+            Seu imóvel tem algum desses problemas?
           </h2>
           <p className="mt-4 text-gray-300 leading-[1.7] drop-shadow-sm sm:text-lg">
-            A conformidade do seu patrimônio é essencial para sua valorização e segurança jurídica. 
-            Selecione as ocorrências abaixo para uma pré-avaliação do seu caso.
+            Marque o que acontece com o seu imóvel e veja se ele precisa de regularização.
           </p>
         </div>
 
@@ -90,7 +89,7 @@ const Problem = () => {
                     Alerta Sistêmico: {count} {count === 1 ? "inconformidade detectada" : "inconformidades detectadas"}.
                   </p>
                   <p className="mt-1 text-[13px] leading-[1.7] text-gray-400">
-                    A presença destes fatores gera passivo documental e desvalorização estrutural do ativo. Recomendamos uma consulta técnica imediata para traçar um plano de mitigação.
+                    A presença destes fatores gera passivo documental e desvalorização do imóvel. Recomendamos uma consulta técnica imediata para traçar um plano de mitigação.
                   </p>
                   <Button asChild size="sm" className="btn-glow mt-5 bg-gradient-to-r from-accent to-orange-400 font-bold text-white shadow-lg shadow-accent/20 transition-all hover:opacity-90" id="problem-cta">
                     <a href={consultLink()} target="_blank" rel="noopener noreferrer">

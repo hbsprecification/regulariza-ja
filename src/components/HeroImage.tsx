@@ -101,18 +101,6 @@ export default function HeroImage() {
         </span>
       </div>
 
-      {/* Top-left HUD label */}
-      <div className="absolute left-5 top-5 flex flex-col gap-0.5 opacity-50">
-        <div className="flex items-center gap-1.5">
-          <span className="inline-block h-1.5 w-1.5 rounded-full bg-cyan-400 animate-pulse" />
-          <p className="text-[9px] font-bold uppercase tracking-[0.25em] text-white/80">Scan Ativo</p>
-        </div>
-      </div>
-
-      {/* Bottom-left coordinates */}
-      <div className="absolute bottom-5 left-5 opacity-25">
-        <p className="text-[8px] font-mono text-white/80">LAT: -14.7912 | LONG: -39.2853</p>
-      </div>
     </div>
   );
 }

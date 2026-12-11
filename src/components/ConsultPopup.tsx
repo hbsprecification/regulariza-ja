@@ -3,8 +3,8 @@ import { X, Home, MessageCircle, CheckCircle2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { consultLink } from "@/lib/contact";
 
-const STORAGE_KEY = "regulariza_ja_popup_dismissed_at";
-const TWENTY_FOUR_H = 24 * 60 * 60 * 1000;
+const SESSION_KEY = "regulariza_ja_popup_shown";
+const DELAY_MS = 25000;
 
 const benefits = [
   "Se o imóvel precisa de regularização",
@@ -16,20 +16,29 @@ const ConsultPopup = () => {
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
-    try {
-      const last = localStorage.getItem(STORAGE_KEY);
-      const should = !last || Date.now() - Number(last) > TWENTY_FOUR_H;
-      if (should) {
-        const t = setTimeout(() => setOpen(true), 1500);
-        return () => clearTimeout(t);
-      }
-    } catch {
+    let shown = false;
+    try { shown = sessionStorage.getItem(SESSION_KEY) === "1"; } catch {}
+    if (shown) return;
+
+    const show = () => {
+      try { sessionStorage.setItem(SESSION_KEY, "1"); } catch {}
       setOpen(true);
+      cleanup();
+    };
+    const t = setTimeout(show, DELAY_MS);
+    const isDesktop = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+    const onLeave = (e: MouseEvent) => {
+      if (!e.relatedTarget && e.clientY <= 0) show();
+    };
+    if (isDesktop) document.addEventListener("mouseout", onLeave);
+    function cleanup() {
+      clearTimeout(t);
+      document.removeEventListener("mouseout", onLeave);
     }
+    return cleanup;
   }, []);
 
   const close = () => {
-    try { localStorage.setItem(STORAGE_KEY, String(Date.now())); } catch {}
     setOpen(false);
   };
 

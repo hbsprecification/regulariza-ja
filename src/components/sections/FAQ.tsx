@@ -14,7 +14,7 @@ const faqs = [
   },
   {
     q: "Quais os riscos de manter o imóvel irregular?",
-    a: "As principais consequências incluem desvalorização imediata de até 30% do ativo, impossibilidade de venda via financiamento bancário, risco de multas e embargos por órgãos fiscalizadores municipais e bloqueios em processos de inventário.",
+    a: "As principais consequências incluem desvalorização do imóvel, impossibilidade de venda via financiamento bancário, risco de multas e embargos por órgãos fiscalizadores municipais e bloqueios em processos de inventário.",
   },
   {
     q: "O que é averbação de construção e por que ela é exigida?",

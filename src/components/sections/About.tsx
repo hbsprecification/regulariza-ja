@@ -108,7 +108,7 @@ const About = () => {
           {/* ── Text column ──────────────────────────────── */}
           <div className="flex flex-col justify-center lg:col-span-3">
             {/* Section label */}
-            <span className="tech-tag">SYS.03 · RESPONSÁVEL TÉCNICO</span>
+            <span className="tech-tag">RESPONSÁVEL TÉCNICO</span>
 
             {/* Name heading */}
             <h2

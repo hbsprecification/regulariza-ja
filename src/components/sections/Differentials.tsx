@@ -13,7 +13,7 @@ const Differentials = () => (
   <section className="blueprint-bg relative overflow-hidden py-16 lg:py-20" aria-labelledby="differentials-heading">
     <div className="container">
       <div className="mx-auto max-w-3xl text-center">
-        <span className="tech-tag justify-center">SYS.05 · DIFERENCIAIS</span>
+        <span className="tech-tag justify-center">DIFERENCIAIS</span>
         <h2 id="differentials-heading" className="mt-3 font-display text-3xl font-black text-white drop-shadow-[0_2px_10px_rgba(255,255,255,0.15)] sm:text-4xl">
           Por que contar com acompanhamento técnico especializado?
         </h2>

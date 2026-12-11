@@ -7,9 +7,9 @@ const services = [
   { icon: LandPlot, title: "Desmembramento e Loteamento", desc: "Estudos de viabilidade, projetos urbanísticos e regularização de fracionamento do solo urbano." },
   { icon: Compass, title: "Viabilidade Urbanística", desc: "Mapeamento das diretrizes de zoneamento municipal, índices construtivos e potencial de ocupação." },
   { icon: FileSearch, title: "Laudos e Perícias de Engenharia", desc: "Vistorias técnicas detalhadas, emissão de ART e laudos estruturais validados pelo conselho regional." },
-  { icon: Users, title: "Consultoria B2B", desc: "Suporte especializado de engenharia legal para imobiliárias, construtoras, advogados e arquitetos parceiros." },
-  { icon: FileText, title: "Diagnóstico de Due Diligence", desc: "Auditoria documental profunda e análise de risco para aquisições seguras de ativos imobiliários." },
-  { icon: Ruler, title: "Conformidade para Crédito", desc: "Adequação técnica de garantias reais para viabilizar operações de financiamento imobiliário." },
+  { icon: Users, title: "Parceria com imobiliárias, advogados e construtoras", desc: "Suporte especializado de engenharia legal para imobiliárias, construtoras, advogados e arquitetos parceiros." },
+  { icon: FileText, title: "Análise antes de comprar um imóvel", desc: "Auditoria documental profunda e análise de risco para aquisições seguras de imóveis." },
+  { icon: Ruler, title: "Imóvel pronto para financiamento", desc: "Adequação técnica de garantias reais para viabilizar operações de financiamento imobiliário." },
 ];
 
 const Services = () => {
@@ -22,9 +22,9 @@ const Services = () => {
       <div className="absolute inset-0 blueprint-bg" aria-hidden />
       <div className="container relative z-10">
         <div ref={headerRef} className="reveal mx-auto max-w-3xl text-center">
-          <span className="tech-tag justify-center">SYS.02 · SOLUÇÕES DE ENGENHARIA</span>
+          <span className="tech-tag justify-center">SOLUÇÕES DE ENGENHARIA</span>
           <h2 id="services-heading" className="mt-4 font-display text-3xl font-black text-white drop-shadow-[0_2px_10px_rgba(255,255,255,0.15)] sm:text-4xl">
-            Inteligência técnica para o seu patrimônio.
+            O que eu posso resolver para você
           </h2>
           <p className="mt-4 text-gray-300 leading-[1.7] drop-shadow-sm sm:text-lg">
             Atuamos em toda a esteira de legalização imobiliária. O primeiro passo da nossa plataforma é uma análise de viabilidade para determinar o roteiro exato de aprovação.

@@ -57,8 +57,6 @@ const Hero = () => {
         {/* ── HUD top bar ── */}
         <div className="flex flex-col gap-3 pt-10 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-            <span className="tech-tag">SYS.HBS / REV.2026</span>
-            <span className="tech-tag-mono hidden md:inline">LAT —14.7912 · LNG —39.2853</span>
           </div>
           <div className="inline-flex items-center gap-2 self-start rounded-full border border-accent/30 bg-accent/10 px-4 py-1.5 text-xs font-semibold text-accent backdrop-blur-sm sm:self-auto">
             <ShieldCheck className="h-3.5 w-3.5" />
@@ -76,7 +74,7 @@ const Hero = () => {
             {/* Platform badge */}
             <div className="mb-5 inline-flex items-center gap-2 rounded-md bg-white/5 px-3 py-1 text-[11px] font-bold uppercase tracking-widest text-white/50 ring-1 ring-white/10">
               <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-              Plataforma de regularização técnica
+              Engenheiro civil · Sul da Bahia
             </div>
 
             <h1
@@ -84,19 +82,18 @@ const Hero = () => {
               id="hero-heading"
               className="reveal font-display text-5xl font-extrabold leading-[1.1] tracking-tight text-white drop-shadow-[0_2px_12px_rgba(255,255,255,0.15)] sm:text-6xl lg:text-[4rem]"
             >
-              Regularize seu imóvel com{" "}
+              Regularize seu imóvel em{" "}
               <span className="bg-gradient-to-r from-accent to-[hsl(var(--accent-glow))] bg-clip-text text-transparent drop-shadow-sm">
-                clareza técnica
-              </span>{" "}
-              e autoridade.
+                Itabuna e Ilhéus
+              </span>
             </h1>
 
             <p
               ref={subRef}
               className="reveal reveal-delay-1 mx-auto mt-6 max-w-xl text-base leading-[1.7] text-gray-300 drop-shadow-sm sm:text-lg lg:mx-0"
             >
-              Uma abordagem de engenharia profissional para a legalização de imóveis e conformidade urbana.
-              Análise técnica gratuita. Atendimento em todo o Brasil.
+              Habite-se, averbação e regularização de obra com engenheiro civil registrado no CREA-BA.
+              Análise inicial gratuita pelo WhatsApp. Também atendo outras cidades do Brasil.
             </p>
 
             {/* CTA buttons */}

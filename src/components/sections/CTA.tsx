@@ -42,13 +42,13 @@ const CTA = () => {
 
           <div className="relative mx-auto max-w-2xl">
             <span className="inline-flex items-center gap-2 rounded-md bg-accent/20 px-3 py-1 font-mono text-[11px] font-bold uppercase tracking-widest text-white ring-1 ring-accent/40 backdrop-blur-sm">
-              <FileCheck2 className="h-3 w-3" /> SYS.CTA · ANÁLISE TÉCNICA GRATUITA
+              <FileCheck2 className="h-3 w-3" /> ANÁLISE TÉCNICA GRATUITA
             </span>
             <div className="beam-divider mx-auto mt-6 max-w-xs" aria-hidden />
             
             <h2 id="cta-heading" className="mt-8 font-display text-4xl font-extrabold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
-              Pronto para colocar seu ativo em{" "}
-              <span className="text-accent-glow">conformidade?</span>
+              Quer saber se o seu imóvel{" "}
+              <span className="text-accent-glow">está regular?</span>
             </h2>
             
             <p className="mx-auto mt-6 max-w-lg text-lg leading-relaxed text-white/70">
@@ -64,7 +64,7 @@ const CTA = () => {
               >
                 <a href={consultLink()} target="_blank" rel="noopener noreferrer">
                   <MessageCircle className="mr-2 h-5 w-5" />
-                  Quero minha auditoria gratuita
+                  Quero minha análise gratuita
                 </a>
               </Button>
               <Button
