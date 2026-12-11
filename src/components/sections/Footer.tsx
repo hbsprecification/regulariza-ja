@@ -8,7 +8,7 @@ const footerLinks = {
     { label: "Análise de Viabilidade", href: "#servicos" },
     { label: "Aprovação de Projetos", href: "#servicos" },
     { label: "Averbação Cartorária", href: "#servicos" },
-    { label: "Due Diligence Técnica", href: "#servicos" },
+    { label: "Análise antes de comprar", href: "#servicos" },
     { label: "Laudos Estruturais", href: "#servicos" },
   ],
   company: [
