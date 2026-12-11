@@ -53,7 +53,7 @@ const TrustSignals = () => (
         </h2>
         <p className="mt-4 text-gray-300 leading-[1.7] drop-shadow-sm">
           Regularizar um imóvel exige conhecimento técnico, responsabilidade profissional e clareza.
-          Veja por que dezenas de proprietários escolhem orientação especializada.
+          Veja por que vale contar com orientação especializada.
         </p>
       </div>
 
